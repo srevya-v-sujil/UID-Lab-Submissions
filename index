@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- starting of the html code -->
+<!-- starting header part -->
+<h1>Hi</h1>
+<h2>Welcome to</h2>
+<title>My First Webpage</title>
+<meta charset="UTF-8">
+<meta name-"description" content-"A short description of my profile">
+<meta name="keywords" content="HTML, web development, student profile">
+<meta name="author" content="srevya">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<!-- body part starts here -->
+<body>
+<h1>practice webpage</h1>
+<p>i am creating this website <br> to practice the skills </p>
+<p>This webpage is created using HTML.</p>
+<hr>
+<h2>My Learning Goals</h2>
+<p>I want to learn <strong>web development</strong>.</p>
+<p>HTML is <em>important</em> for building webpages.</p>
+<p>My focus is <mark>HTML fundamentals</mark>.</p>
+<p>Water is H<sub>2</sub>0 and a square is x<sup>2</sup>.</p>
+<p><del>Only study theory</del>
+<ins>Practise by building webpages</ins>. </p>
+<hr>
+<h2>A FEW THINGS ABOUT MY FIELD</h2>
+<p>i am a <ins><i>btech</i> student</ins> in <b>ai and ds</b> </p>
+<p>one of the course <del>is</del> <ins>in</ins> s4 is <mark>web development</mark> </p>
+<p>to use <strong><em>subcript</em> and <em>superscript</em></strong> we write h<sub>2</sub>o and 3<sup>2</sup>= 9 .< /p>
+
+</body>
+
+</html
